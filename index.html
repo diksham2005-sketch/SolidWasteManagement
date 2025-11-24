@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Solid Waste Fun</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+<header>
+<h1>🌟 Solid Waste Fun! 🌟</h1>
+<nav>
+<a href="/">Home</a>
+<a href="/about">About</a>
+<a href="/contact">Contact</a>
+<a href="/register">Register</a>
+</nav>
+</header>
+
+<section class="intro">
+<h2>Hey Kids! Learn How to Sort Your Trash</h2>
+<p>Click on the cards to learn what goes where!</p>
+</section>
+
+<section class="waste-types">
+<h2>Types of Waste</h2>
+<div class="cards">
+<div class="card" id="biodegradable">
+<h3>🍎 Biodegradable</h3>
+<p>Food scraps, leaves, paper.</p>
+</div>
+<div class="card" id="recyclable">
+<h3>♻️ Recyclable</h3>
+<p>Plastic, glass, metals.</p>
+</div>
+<div class="card" id="non-recyclable">
+<h3>🚫 Non-Recyclable</h3>
+<p>Sanitary waste, ceramics, broken toys.</p>
+</div>
+</div>
+</section>
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

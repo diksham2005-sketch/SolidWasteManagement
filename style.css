@@ -1,0 +1,112 @@
+body {
+font-family: 'Comic Sans MS', cursive, sans-serif;
+margin: 0;
+padding: 0;
+background: #fff8dc;
+color: #333;
+}
+
+header {
+background: #ff6f61;
+color: white;
+padding: 20px;
+text-align: center;
+border-bottom: 5px solid #ffd700;
+}
+
+nav a {
+color: white;
+margin: 0 15px;
+text-decoration: none;
+font-weight: bold;
+}
+
+nav a:hover {
+text-decoration: underline;
+}
+
+.intro, .waste-types {
+padding: 20px;
+text-align: center;
+}
+
+.cards {
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+gap: 15px;
+margin-top: 20px;
+}
+
+.card {
+background: linear-gradient(135deg, #fffa87, #ffb347);
+padding: 20px;
+border-radius: 15px;
+width: 180px;
+box-shadow: 3px 3px 10px rgba(0,0,0,0.3);
+cursor: pointer;
+transition: transform 0.3s, background 0.3s;
+}
+
+.card:hover {
+transform: scale(1.1);
+background: linear-gradient(135deg, #ffda87, #ff7b34);
+}
+
+h1, h2 {
+font-family: 'Comic Sans MS', cursive, sans-serif;
+}
+
+/* Registration Form */
+.register-form {
+display: flex;
+flex-direction: column;
+max-width: 400px;
+margin: 0 auto;
+background: #ffe4e1;
+padding: 20px;
+border-radius: 15px;
+box-shadow: 3px 3px 10px rgba(0,0,0,0.2);
+}
+
+.register-form label {
+margin-top: 10px;
+font-weight: bold;
+}
+
+.register-form input {
+padding: 10px;
+margin-top: 5px;
+border-radius: 10px;
+border: 1px solid #ccc;
+}
+
+.register-form button {
+margin-top: 20px;
+padding: 12px;
+background: #ff6f61;
+color: white;
+font-weight: bold;
+border: none;
+border-radius: 10px;
+cursor: pointer;
+transition: background 0.3s;
+}
+
+.register-form button:hover {
+background: #ff3b2f;
+}
+
+.success-message {
+text-align: center;
+font-weight: bold;
+color: green;
+margin-bottom: 10px;
+}
+
+@media (max-width: 600px) {
+.cards {
+flex-direction: column;
+align-items: center;
+}
+}
